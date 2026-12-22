@@ -73,5 +73,20 @@ for(var i=0;i<operator.length;i=i+1 ){
     })
 }
 
+var number = document.getElementsByClassName("number");
+
+for (var i = 0; i < number.length; i++) {
+    number[i].addEventListener('click', function () {
+        var
+
+        output = reverseNumberFormat(getOutput()); if (output != NaN) { // If output is a number output=output + this.id;
+
+            printoutput(output);
+
+        }
+    });
+
+}
+
 
 
